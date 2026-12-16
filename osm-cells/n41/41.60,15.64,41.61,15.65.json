@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.6,"west":15.64,"north":41.61,"east":15.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2251830702",41.60257,15.64079,"Repower MM3.4","power/generator"],["way/405728867",41.60705,15.64668,"","man_made/storage_tank"]]}

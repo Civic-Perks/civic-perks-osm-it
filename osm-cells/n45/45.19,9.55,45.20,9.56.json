@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.19,"west":9.55,"north":45.2,"east":9.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9402510206",45.19041,9.55962,"DHL","amenity/post_depot"],["way/318860161",45.19351,9.55012,"","amenity/parking"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.18,"west":9.8,"north":46.19,"east":9.81},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5171883037",46.18378,9.80736,"","amenity/drinking_water"],["way/533030947",46.18439,9.80771,"Vasca antincendio","emergency/water_tank"]]}

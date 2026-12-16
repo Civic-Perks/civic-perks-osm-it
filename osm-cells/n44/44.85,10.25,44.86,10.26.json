@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.85,"west":10.25,"north":44.86,"east":10.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5851845645",44.85027,10.25979,"","amenity/fuel"],["way/1001387033",44.85547,10.2583,"Cimitero di Viarolo","landuse/cemetery"]]}

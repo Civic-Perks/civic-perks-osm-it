@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.02,"west":15.95,"north":41.03,"east":15.96},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/699225934",41.02098,15.95661,"","amenity/drinking_water"],["way/236142545",41.02154,15.95651,"Cimitero di Montemilone","landuse/cemetery"]]}

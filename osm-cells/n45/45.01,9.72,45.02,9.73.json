@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.01,"west":9.72,"north":45.02,"east":9.73},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4855455824",45.01446,9.72439,"","amenity/restaurant"],["way/77339821",45.01829,9.7207,"Cimitero di Mucinasso","landuse/cemetery"]]}

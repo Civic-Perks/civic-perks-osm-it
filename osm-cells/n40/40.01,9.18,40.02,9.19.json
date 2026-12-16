@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.01,"west":9.18,"north":40.02,"east":9.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3512654369",40.01355,9.18389,"","amenity/drinking_water"],["way/462159736",40.01711,9.18202,"Nuovo Cimitero di Tonara","landuse/cemetery"]]}

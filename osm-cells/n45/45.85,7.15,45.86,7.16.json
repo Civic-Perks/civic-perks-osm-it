@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.85,"west":7.15,"north":45.86,"east":7.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2385612501",45.85545,7.15104,"Praz d'Arc","highway/bus_stop"],["way/83164179",45.85552,7.15086,"","amenity/parking"]]}

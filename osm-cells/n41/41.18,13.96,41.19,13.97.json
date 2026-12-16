@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.18,"west":13.96,"north":41.19,"east":13.97},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5853344322",41.18036,13.96297,"","amenity/fuel"],["way/286943142",41.18295,13.96442,"Cimitero Falciano del Massico","landuse/cemetery"]]}

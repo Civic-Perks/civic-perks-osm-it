@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.11,"west":11.23,"north":45.12,"east":11.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1423073220",45.11285,11.23533,"","amenity/place_of_worship"],["node/3460300633",45.11411,11.2344,"Santa Teresa","highway/bus_stop"]]}

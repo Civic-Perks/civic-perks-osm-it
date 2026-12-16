@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.29,"west":10.71,"north":45.3,"east":10.72},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4362608065",45.29375,10.71735,"La Fontana","amenity/restaurant"],["way/438523995",45.29399,10.71693,"","amenity/parking"]]}

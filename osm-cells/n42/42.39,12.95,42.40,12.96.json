@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.39,"west":12.95,"north":42.4,"east":12.96},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2535346655",42.39962,12.9589,"","amenity/drinking_water"],["way/245618889",42.39999,12.95766,"Petescia","landuse/farmland"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.73,"west":11.73,"north":45.74,"east":11.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7467018394",45.7324,11.73255,"Enel","amenity/charging_station"],["way/145978991",45.7399,11.73962,"","amenity/parking"]]}

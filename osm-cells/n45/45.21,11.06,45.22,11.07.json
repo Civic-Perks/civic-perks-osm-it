@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.21,"west":11.06,"north":45.22,"east":11.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6337192745",45.21029,11.06291,"","emergency/fire_hydrant"],["way/289713671",45.2141,11.06203,"cimitero di Engazzà","landuse/cemetery"]]}

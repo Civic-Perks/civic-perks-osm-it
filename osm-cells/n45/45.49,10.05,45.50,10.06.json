@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.49,"west":10.05,"north":45.5,"east":10.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2144825860",45.49,10.0553,"","amenity/parking"],["way/202491356",45.49064,10.05948,"Solar plan","power/generator"]]}

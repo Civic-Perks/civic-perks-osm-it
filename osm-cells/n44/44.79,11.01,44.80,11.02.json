@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.79,"west":11.01,"north":44.8,"east":11.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1774629817",44.79033,11.01858,"","amenity/parking"],["way/1002580685",44.79071,11.01775,"Cimitero di San Prospero","landuse/cemetery"]]}

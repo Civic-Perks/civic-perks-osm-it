@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.16,"west":14.45,"north":41.17,"east":14.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8108853702",41.16001,14.45256,"","amenity/parking"],["way/956079000",41.16412,14.45785,"Cimitero di Castel Campagnano","landuse/cemetery"]]}

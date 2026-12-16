@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.94,"west":10.1,"north":45.95,"east":10.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/472358204",45.94837,10.10449,"","amenity/parking"],["node/10862580558",45.9485,10.1043,"","amenity/charging_station"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.36,"west":8.66,"north":45.37,"east":8.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3932372955",45.36027,8.66739,"Tamoil","amenity/fuel"],["way/1249038287",45.3673,8.6603,"","amenity/waste_transfer_station"]]}

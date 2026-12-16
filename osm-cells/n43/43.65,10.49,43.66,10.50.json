@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.65,"west":10.49,"north":43.66,"east":10.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5239475178",43.65469,10.49081,"","historic/memorial"],["way/269282812",43.65489,10.4962,"Cimitero di Macerata","landuse/cemetery"]]}

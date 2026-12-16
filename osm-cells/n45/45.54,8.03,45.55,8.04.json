@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.54,"west":8.03,"north":45.55,"east":8.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5853344061",45.54589,8.03651,"","amenity/fuel"],["way/104520953",45.54943,8.03722,"Cimitero di Biella","landuse/cemetery"]]}

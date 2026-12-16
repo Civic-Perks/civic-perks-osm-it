@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.28,"west":16.25,"north":40.29,"east":16.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9482932016",40.28098,16.25108,"","amenity/drinking_water"],["way/995867841",40.28101,16.25137,"Cimitero di Alianello","landuse/cemetery"]]}

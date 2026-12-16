@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.23,"west":9.38,"north":45.24,"east":9.39},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/720874597",45.23405,9.38936,"","man_made/storage_tank"],["node/4741452938",45.2341,9.38503,"BTS eNB ID 26205 - LTE","man_made/mast"]]}

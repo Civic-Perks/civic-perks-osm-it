@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.76,"west":12.64,"north":45.77,"east":12.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/194315186",45.76531,12.64046,"","amenity/school"],["way/194313666",45.76699,12.64451,"cimitero di Lorenzaga","landuse/cemetery"]]}

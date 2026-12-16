@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.38,"west":17.97,"north":40.39,"east":17.98},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/243240609",40.38549,17.9718,"","amenity/parking"],["way/243240601",40.38624,17.97195,"Cimitero","landuse/cemetery"]]}

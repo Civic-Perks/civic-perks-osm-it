@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.66,"west":12.34,"north":45.67,"east":12.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/193973866",45.66911,12.34218,"cimitero di Olmi","landuse/cemetery"],["way/110332191",45.66971,12.34227,"","amenity/parking"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.69,"west":15.59,"north":41.7,"east":15.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/288489579",41.69091,15.59742,"","amenity/drinking_water"],["way/405568384",41.69161,15.59817,"","man_made/storage_tank"]]}

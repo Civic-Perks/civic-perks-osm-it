@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.63,"west":12.34,"north":45.64,"east":12.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4959446874",45.63485,12.34097,"CdV La Canonica","aeroway/aerodrome"],["way/915059212",45.63605,12.34299,"","aeroway/runway"]]}

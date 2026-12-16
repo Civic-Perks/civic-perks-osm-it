@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.12,"west":10.7,"north":44.13,"east":10.71},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1641251527",44.12484,10.70259,"","amenity/drinking_water"],["node/11241293688",44.12514,10.70226,"","emergency/fire_hydrant"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.63,"west":10.31,"north":43.64,"east":10.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/171243199",43.63829,10.31377,"Il Cacciatore","amenity/restaurant"],["node/3609856405",43.63864,10.314,"","emergency/fire_hydrant"]]}

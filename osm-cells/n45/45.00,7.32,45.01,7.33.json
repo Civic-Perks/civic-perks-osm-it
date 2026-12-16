@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45,"west":7.32,"north":45.01,"east":7.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2820281811",45.00003,7.3268,"","amenity/drinking_water"],["way/660043284",45.00028,7.32649,"Cimitero di Verna","landuse/cemetery"]]}

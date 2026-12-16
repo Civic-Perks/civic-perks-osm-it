@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.61,"west":8.22,"north":45.62,"east":8.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/711395541",45.61197,8.22455,"Parco Arcobaleno","leisure/park"],["node/13393465001",45.61303,8.22196,"","emergency/defibrillator"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.26,"west":10.04,"north":45.27,"east":10.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11119739104",45.26995,10.04168,"","amenity/drinking_water"],["way/560264661",45.26999,10.0413,"San Michele","amenity/place_of_worship"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.26,"west":14.52,"north":41.27,"east":14.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5851839928",41.26481,14.52754,"IP","amenity/fuel"],["way/846974964",41.26978,14.52774,"","man_made/wastewater_plant"]]}
