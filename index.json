@@ -4,7 +4,7 @@
   "iso": "IT",
   "name": "Italy"
  },
- "at": "2026-12-16T05:23:29Z",
+ "at": "2026-12-17T04:44:56Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -1662,7 +1662,7 @@
  },
  "transport": {
   "schema": "civic-perks.osm-transport/country/1",
-  "at": "2026-12-16T05:23:29Z",
+  "at": "2026-12-17T04:44:56Z",
   "count": 188252,
   "routes": 11247,
   "parts": 25,
